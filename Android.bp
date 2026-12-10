@@ -1,0 +1,17 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// Shader-drawn energy effects for chips and cards, animated between effect states.
+android_library {
+    name: "EnergyEffectsLib",
+    srcs: ["src/**/*.kt"],
+    manifest: "AndroidManifest.xml",
+    use_resource_processor: true,
+    static_libs: [
+        "EnergyEffectsColorsLib",
+        "androidx.annotation_annotation",
+        "androidx.compose.animation_animation-core",
+        "androidx.compose.ui_ui-graphics",
+    ],
+}
